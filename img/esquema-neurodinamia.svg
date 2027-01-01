@@ -16,7 +16,6 @@
 
   <!-- Encabezado del esquema -->
   <text x="36" y="42" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">PERFIL MECÁNICO CONCEPTUAL</text>
-  <text x="524" y="42" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="11" text-anchor="end">FIG. 01</text>
 
   <!-- Bloque 1: Deslizamiento (Slider) -->
   <rect x="36" y="68" width="488" height="114" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
@@ -41,9 +40,9 @@
 
   <!-- Bloque 2: Tensión (Tensioner) -->
   <rect x="36" y="200" width="488" height="114" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <rect x="52" y="216" width="124" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-  <text x="114" y="231" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Tensión (Tensioner)</text>
-  <text x="508" y="231" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="end">Menor excursión · Mayor elongación</text>
+  <rect x="52" y="216" width="124" height="22" rx="11" fill="#ECFEFF" stroke="#A5F3FC" stroke-width="1"/>
+  <text x="114" y="231" fill="#155E75" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Tensión (Tensioner)</text>
+  <text x="508" y="231" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="end">Menor excursión · Mayor tensión</text>
 
   <!-- Canal mecánico -->
   <line x1="76" y1="270" x2="484" y2="270" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
