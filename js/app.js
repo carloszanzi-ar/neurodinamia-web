@@ -78,7 +78,7 @@
 
     // Restablecer al pasar a escritorio
     window.addEventListener('resize', function () {
-      if (window.innerWidth >= 768 && nav.classList.contains('abierto')) {
+      if (window.innerWidth >= 1024 && nav.classList.contains('abierto')) {
         cerrarMenu();
       }
     });

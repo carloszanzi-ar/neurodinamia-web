@@ -769,7 +769,10 @@ code {
 
 .modulo-card__visual {
   grid-column: 1 / -1;
+  width: 100%;
   max-width: 46rem;
+  justify-self: center;
+  margin-inline: auto;
   margin-top: 0.5rem;
 }
 
@@ -1164,7 +1167,32 @@ code {
     align-items: flex-end;
   }
 
-  /* Navegación de escritorio en línea */
+  .grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .galeria-clinica--dos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cta-bloque {
+    padding: 2.5rem;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 3rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contenedor {
+    padding-inline: 2rem;
+  }
+
+  /* Navegación de escritorio en línea (evita saltos de línea con 5 enlaces en tablets) */
   .header-inner {
     justify-content: space-between;
   }
@@ -1204,8 +1232,9 @@ code {
   }
 
   .nav-enlace {
-    padding: 0.5rem 0.75rem;
+    padding: 0.5rem 0.7rem;
     position: relative;
+    white-space: nowrap;
   }
 
   .nav-enlace[aria-current="page"] {
@@ -1217,37 +1246,12 @@ code {
   .nav-enlace[aria-current="page"]::after {
     content: "";
     position: absolute;
-    left: 0.75rem;
-    right: 0.75rem;
+    left: 0.7rem;
+    right: 0.7rem;
     bottom: 0.1rem;
     height: 3px;
     background-color: var(--color-nav-active-line);
     border-radius: 2px;
-  }
-
-  .grid--3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .galeria-clinica--dos {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .cta-bloque {
-    padding: 2.5rem;
-    grid-template-columns: 1.05fr 1fr;
-    gap: 3rem;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 2.5rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  .contenedor {
-    padding-inline: 2rem;
   }
 
   .hero {
